@@ -1,0 +1,6 @@
+{
+  "name": "agent-helm-conversor-de-unidades-y-divisa-moqyhp11",
+  "version": "1.0.0",
+  "description": "Proyecto de Helm [Gen2]: conversor de unidades y divisas",
+  "main": "index.js"
+}
